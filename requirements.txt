@@ -1,0 +1,8 @@
+customtkinter
+google-generativeai
+python-dotenv
+Pillow
+python-docx
+reportlab
+PyPDF2
+pdfplumber
