@@ -4,13 +4,12 @@ venv/
 
 # Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 
 # VS Code
 .vscode/
 
-# Banco de Dados
+# Banco de dados local
 database/*.db
 database/*.sqlite
 
@@ -25,6 +24,6 @@ logs/
 # Variáveis de ambiente
 .env
 
-# Arquivos do sistema
+# Sistema
 Thumbs.db
 .DS_Store
